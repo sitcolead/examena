@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30T00:00:00Z",
+  "readinessValidityDays": 7,
+  "examena": {
+    "minMacosOsVersion": "13.0",
+    "minVcRedistVersion": "14.40.0.0",
+    "protocolScheme": "apegv2",
+    "windowsAppPath": "C:\\Program Files\\Examena\\app\\Examena.exe",
+    "windowsUninstallDisplayName": "Examena App",
+    "windowsRequiredServices": [
+      "ExamenaGuardAgent",
+      "ExamenaUpdateService"
+    ],
+    "macosTeamId": "8RBT6FY7HU",
+    "macosAppPath": "/Applications/Examena.app",
+    "macosAppBundleId": "com.avepoint.ems.apegv2",
+    "macosSystemExtensionId": "com.avepoint.ems.apegv2.extension",
+    "macosDaemonLabel": "com.avepoint.ems.apegv2.daemon",
+    "macosDaemonPlistPath": "/Library/LaunchDaemons/com.avepoint.ems.apegv2.daemon.plist",
+    "macosDaemonBinaryPath": "/Library/Application Support/Examena/Services/com.avepoint.ems.apegv2.daemon",
+    "macosAgentLabel": "com.avepoint.ems.apegv2.agent",
+    "macosAgentPlistPath": "/Library/LaunchAgents/com.avepoint.ems.apegv2.agent.plist",
+    "macosAgentBinaryPath": "/Library/Application Support/Examena/Services/com.avepoint.ems.apegv2.agent",
+    "macosHelperLabel": "com.avepoint.ems.apegv2.toolbox.helper",
+    "macosHelperPath": "/Library/PrivilegedHelperTools/com.avepoint.ems.apegv2.toolbox.helper",
+    "downloadPageUrl": "https://xsite.singaporetech.edu.sg/shared/SIT/branding/Download.html",
+    "windowsInstallerUrl": "https://download.edutechonline.com/apps/Examena_App.Setup.msi",
+    "macosInstallerUrl": "https://download.edutechonline.com/apps/Examena_App.Setup.dmg",
+    "vcRedistX64Url": "https://aka.ms/vc14/vc_redist.x64.exe",
+    "vcRedistArm64Url": "https://aka.ms/vc14/vc_redist.arm64.exe",
+    "vcRedistX86Url": "https://aka.ms/vc14/vc_redist.x86.exe",
+    "mockQuizLabel": "SIT xSiTe Mock Quiz",
+    "mockQuizUrl": "https://xsite.singaporetech.edu.sg/d2l/le/sequenceLauncher/153946/View",
+    "selfServicePortalUrl": "https://selfservice.singaporetech.edu.sg",
+    "studentGuideUrl": "https://xsite.singaporetech.edu.sg/shared/SIT/branding/UserGuides.html",
+    "vendorInstallGuideUrl": "https://cdn.maivenpoint.com/assets/webhelp/examena-user-guide-for-candidate/index.htm#!Documents/howtoprepareforclosedbookexams.htm"
+  },
+  "thresholds": {
+    "minInstalledRamMb": 4096,
+    "minAvailableRamMb": 2048,
+    "minFreeDiskMb": 1024,
+    "recommendedFreeDiskMb": 5120,
+    "minBatteryPercent": 50,
+    "maxCpuPercent": 80,
+    "maxLatencyMs": 300,
+    "minWifiSignalPercent": 40,
+    "minSleepMinutes": 90,
+    "minChromeMajor": 158,
+    "minEdgeMajor": 158
+  },
+  "network": {
+    "campusApprovedSsids": [
+      "SIT-WIFI"
+    ],
+    "campusDiscouragedSsids": [
+      "eduroam",
+      "SIT-GUEST"
+    ],
+    "endpoints": [
+      {
+        "id": "xsite",
+        "label": "xSiTe LMS",
+        "url": "https://xsite.singaporetech.edu.sg/",
+        "required": true
+      },
+      {
+        "id": "examena",
+        "label": "Examena",
+        "url": "https://examena.edutechonline.com/",
+        "required": true
+      },
+      {
+        "id": "portal",
+        "label": "MaivenPoint portal",
+        "url": "https://portal.edutechonline.com/",
+        "required": false
+      },
+      {
+        "id": "cdn",
+        "label": "Examena candidate guide",
+        "url": "https://cdn.maivenpoint.com/assets/webhelp/examena-user-guide-for-candidate/index.htm",
+        "required": false
+      }
+    ]
+  },
+  "signatures": {
+    "vpnProcesses": [
+      "tailscaled",
+      "tailscale-ipn",
+      "tailscale",
+      "nordvpn-service",
+      "nordvpn",
+      "expressvpnd",
+      "expressvpn",
+      "openvpn",
+      "wireguard",
+      "warp-svc",
+      "cloudflare warp",
+      "vpnagent",
+      "pangpa",
+      "protonvpn"
+    ],
+    "vpnInterfacePatterns": [
+      "tailscale",
+      "pangp virtual ethernet",
+      "globalprotect",
+      "wintun",
+      "wireguard",
+      "nordlynx",
+      "utun",
+      "tun",
+      "tap",
+      "ppp"
+    ],
+    "recordingProcesses": [
+      "obs64",
+      "obs32",
+      "obs",
+      "bdcam",
+      "screenflow",
+      "camtasia",
+      "xsplit"
+    ],
+    "screenShareProcesses": [
+      "zoom",
+      "ms-teams",
+      "teams",
+      "discord",
+      "webex",
+      "slack"
+    ],
+    "remoteAccessProcesses": [
+      "anydesk",
+      "teamviewer",
+      "rustdesk",
+      "parsec",
+      "remoting_host",
+      "splashtop"
+    ],
+    "vmProcesses": [
+      "vmware",
+      "vmware-vmx",
+      "virtualbox",
+      "vboxheadless",
+      "prl_vm_app",
+      "vmwp"
+    ],
+    "wslProcesses": [
+      "vmmem",
+      "vmmemwsl",
+      "wslhost",
+      "wslservice"
+    ],
+    "aiAndOverlayProcesses": [
+      "chatgpt",
+      "claude",
+      "ditto",
+      "rtss",
+      "rivatuner",
+      "nvidia overlay"
+    ],
+    "virtualCameraPatterns": [
+      "obs virtual",
+      "manycam",
+      "snap camera",
+      "camo",
+      "iriun",
+      "droidcam",
+      "epoccam",
+      "ndi webcam",
+      "virtual camera"
+    ],
+    "riskyExtensionNames": [
+      "uBlock",
+      "AdBlock",
+      "Adblock Plus",
+      "AdGuard",
+      "Privacy Badger",
+      "Ghostery",
+      "Dark Reader",
+      "Brave Shield",
+      "DuckDuckGo",
+      "NoScript",
+      "uMatrix"
+    ]
+  },
+  "urls": {
+    "webCheckerUrl": "https://sitcolead.github.io/examena/readiness/",
+    "cookieProbeUrl": "https://sitcolead-examena-probe.pages.dev/",
+    "windowsPortableDownloadUrl": "",
+    "macosDmgDownloadUrl": "",
+    "remoteConfigUrl": ""
+  }
+}
